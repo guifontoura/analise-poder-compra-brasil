@@ -1,0 +1,30 @@
+# ==========================================================
+# Análise de Poder de Compra: Rendimento Médio vs. IPCA
+# Módulo 18 | EBAC - Escola Britânica de Artes Criativas e Tecnologia
+#
+# Arquivo de dependências do projeto
+# Este arquivo lista todas as bibliotecas externas necessárias
+# para executar os scripts do módulo.
+#
+# Para instalar:
+# pip install -r requirements.txt
+# ==========================================================
+
+# Biblioteca para realizar requisições HTTP/HTTPS
+# Utilizada para acessar APIs públicas (Banco Central do Brasil)
+# e para download de arquivos via HTTP/FTP (IBGE)
+requests
+
+# Biblioteca para análise e manipulação de dados tabulares
+# Utilizada para transformar dados JSON em DataFrames
+# e exportar os resultados para arquivos CSV
+pandas
+
+# Biblioteca de framework para processamento de dados em memória
+# Utilizada como "motor" (engine) pelo Pandas para leitura e escrita 
+# de arquivos no formato Parquet, garantindo maior performance e 
+# compactação de dados em comparação ao CSV
+pyarrow
+
+# Visualização de dados
+matplotlib
